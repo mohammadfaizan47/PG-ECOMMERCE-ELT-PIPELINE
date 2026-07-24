@@ -28,7 +28,7 @@ Secrets Management   : AWS Secrets Manager
 Testing              : Pytest
 Version Control      : Git, Github
 ```
-## Repository Structure
+## Repository Structure:
 ```
 PG-ECOMMERCE-ELT-PIPELINE/
 ├── config/ # Environment configs (dev, prod, data generation)
