@@ -28,3 +28,19 @@ Secrets Management   : AWS Secrets Manager
 Testing              : Pytest
 Version Control      : Git, Github
 ```
+## Repository Structure
+PG-ECOMMERCE-ELT-PIPELINE/
+├── config/ # Environment configs (dev, prod, data generation)
+│ ├── dev.yaml
+│ ├── prod.yaml
+│ └── gen.yaml
+├── dags/ # Airflow DAGs (orchestration)
+├── docs/ # Data dictionary — one .md per source table
+│ ├── users.md
+│ ├── products.md
+│ ├── orders.md
+│ ├── order_items.md
+│ └── inventory.md
+├── expectations/ # Great Expectations suites (data quality)
+├── notebooks/ # Databricks/PySpark exploration notebooks
+├── tasks/ # Core Python modules
