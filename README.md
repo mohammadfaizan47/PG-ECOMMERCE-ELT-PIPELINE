@@ -29,6 +29,7 @@ Testing              : Pytest
 Version Control      : Git, Github
 ```
 ## Repository Structure
+```
 PG-ECOMMERCE-ELT-PIPELINE/
 ├── config/ # Environment configs (dev, prod, data generation)
 │ ├── dev.yaml
@@ -44,3 +45,15 @@ PG-ECOMMERCE-ELT-PIPELINE/
 ├── expectations/ # Great Expectations suites (data quality)
 ├── notebooks/ # Databricks/PySpark exploration notebooks
 ├── tasks/ # Core Python modules
+│ ├── init.py
+│ └── faker_generator.py
+├── tests/ # Pytest test suite
+├── venv/ # Python 3.11 virtual environment (gitignored)
+├── .env.example # Environment variable template
+├── .gitignore
+├── LICENSE # MIT
+├── Makefile # Common command shortcuts
+├── project_guide.txt # Personal working notes (gitignored)
+├── requirements.txt # Python dependencies
+└── run_faker.py # Entry point — generates & inserts fake data into RDS
+```
